@@ -1,4 +1,8 @@
-=== May 23 2016 ===
+### May 24 2016
+
+To expose a web server, make sure to add the port your app is listening to to the security group rules - just add HTTP for general web calls, and add custom TCP rule for any random port, and put 0.0.0.0/0 as port.
+
+### May 23 2016
 
 uninstall java 7 and install java 8 on aws ec2 host:
 http://serverfault.com/a/664651
