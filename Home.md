@@ -1,3 +1,8 @@
+### May 30 2016
+To get mvn package to build the uber jar, I added a section in pom.xml plugins - first is the one to build, the second, shade, is the one to do an uber jar I believe.
+
+to use log4j RollingFileAppender (switches to using new file name based on date/time) must add apache log4j extras to the pom file.  Also, to use SLF4J must add slf4j-api and log4j to pom file AND must add slf4j-log4j12-VERSION.jar to classpath in the java command that runs the app on the server host.  Also, see log4j.properties for a real example of using date in file name, and printing to file AND standard out. You can define your own name of the appender - I've used 'stdout' and 'rollingAppender' but any string will do I think.
+
 ### May 25 2016
 “Invalid signature file” error when trying to run a jar : http://stackoverflow.com/a/6743609
 
